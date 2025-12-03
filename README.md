@@ -1,1 +1,13 @@
-# FDBN-Based-Multimodal-Fusion-for-Ordinal-Sentiment-Analysis
+# Fusing Multimodalities through DBN in Label Distribution Learning Enhanced Ordinal Regression for Sentiment Analysis trained by RL
+
+Multimodal Sentiment Analysis (MSA) integrates textual, visual, and audio cues to enhance sentiment classification accuracy. Traditional classification and regression-based approaches struggle to capture ordinal relationships among sentiment labels and to manage label ambiguity, leading to suboptimal performance, training instability, and computational overhead. To address these challenges, this study proposes a Label Distribution Learning with Enhanced Ordinal Regression (LDL-EOR) framework trained using Reinforcement Learning (RL). A Dynamic Bayesian Network (DBN) is employed for multimodal fusion, ensuring effective feature integration while mitigating modality-specific uncertainties. The LDL-EOR formulation captures ordinal relationships through smooth label-distribution transitions and reduces misclassification variance. To explicitly align the proposed modules with the identified challenges, the framework integrates DBN-based probabilistic fusion, LDL-EOR, and an RL-driven adaptive distribution optimizer, where each component directly targets a specific limitation of current MSA systems: DBN suppresses cross-modal uncertainty, LDL-EOR resolves ordinal inconsistencies and label ambiguity, and RL stabilizes distribution learning under noisy multimodal conditions. The RL module dynamically adjusts label-distribution parameters, enhancing robustness while reducing training errors and computational cost. Experimental evaluations on CMU-MOSEI demonstrate that the proposed approach outperforms state-of-the-art methods, achieving an accuracy of 92.8%. These results validate the efficiency of the developed model in advancing multimodal sentiment classification and establishing a new performance benchmark.
+The major contributions are outlined below:
+
+•	To optimize sentiment intensity estimation, the proposed LDL-EOR model integrates ordinal constraints into sentiment prediction, ensuring smooth label distribution transitions while reducing misclassification variance and addressing the issue in expression ability. RL dynamically adjusts LDL parameters, enhancing robustness and stability.
+
+•	To achieve effective multimodal fusion, a DBN-based fusion mechanism is introduced, adaptively integrating text, audio, and visual features while mitigating modality-specific uncertainties and preserving cross-modal complementary information.
+
+•	To ensure computational efficiency and scalability, the proposed RL-LDL-EOR framework reduces computational overhead by optimizing model parameters, achieving superior sentiment classification while maintaining lower GPU memory consumption and faster inference times.
+
+<img width="462" height="288" alt="image" src="https://github.com/user-attachments/assets/8ce43ade-1bfe-49e6-b849-f7e29a195e46" />
+
